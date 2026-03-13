@@ -1,0 +1,102 @@
+
+// CTA SECTION
+
+.cta-section {
+  padding: 5rem 0;
+  background: $gray-bg;
+
+  .cta-card {
+    max-width: 74.75rem;
+    margin: 0 auto;
+    padding: 3.75rem 4.375rem;
+    border-radius: 1.375rem;
+    color: $white;
+    overflow: hidden;
+    position: relative;
+    background: radial-gradient(71.14% 136.42% at 2.78% 5.87%, #0e47b5 0%, #04064a 100%);
+
+    .cta-title {
+      font-weight: 600;
+      font-size: 2rem;
+      line-height: 3.125rem;
+      margin-bottom: 1.125rem;
+      max-width: 46.25rem;
+    }
+
+    .cta-subtitle {
+      font-size: 1.25rem;
+      margin-bottom: 1.75rem;
+      opacity: 0.85;
+    }
+
+    .cta-btn {
+      background: $white;
+      color: #2446ff;
+      border: none;
+      padding: 0.75rem 1.5rem;
+      border-radius: 0.625rem;
+      font-weight: 600;
+      font-size: 0.9375rem;
+      display: inline-flex;
+      align-items: center;
+      gap: 0.625rem;
+      box-shadow: 0 0.625rem 1.25rem rgba(0, 0, 0, 0.15);
+      cursor: pointer;
+      transition: transform 0.2s ease;
+
+      &:hover {
+        transform: translateY(-2px);
+      }
+    }
+
+    .cta-graphic {
+      position: absolute;
+      bottom: 0;
+      right: 0;
+      max-width: 17.5rem;
+    }
+  }
+}
+
+@media (max-width: $bp-md) {
+  .cta-section .cta-card {
+    .cta-graphic {
+      display: none;
+    }
+
+    padding: 3.125rem 2.1875rem;
+
+    .cta-title {
+      font-size: 1.625rem;
+      line-height: 2.375rem;
+    }
+
+    .cta-subtitle {
+      font-size: 1.125rem;
+    }
+  }
+}
+
+@media (max-width: $bp-sm) {
+  .cta-section {
+    padding: 3.125rem 0;
+
+    .cta-card {
+      padding: 2.5rem 1.5rem;
+      border-radius: 1rem;
+      margin: 0 1.25rem;
+      max-width: calc(100% - 2.5rem);
+
+      .cta-title {
+        font-size: 1.375rem;
+        line-height: 2rem;
+        margin-bottom: 0.75rem;
+      }
+
+      .cta-subtitle {
+        font-size: 1rem;
+        margin-bottom: 1.25rem;
+      }
+    }
+  }
+}

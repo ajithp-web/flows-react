@@ -1,0 +1,121 @@
+
+// FOOTER
+
+.finvesto-footer {
+  background: $black;
+  color: $white;
+  padding: 5rem 0 4.375rem;
+
+  .section-inner {
+    max-width: 74.75rem;
+    margin: 0 auto;
+  }
+
+  .footer-logo {
+    width: 8.75rem;
+    margin-bottom: 1.375rem;
+  }
+
+  .footer-text {
+    color: $gray-light;
+    font-size: 0.9375rem;
+    line-height: 1.6;
+    max-width: 20rem;
+    margin-bottom: 1.375rem;
+  }
+
+  .expert-btn-footer {
+    background: $white;
+    color: #1b1b1b;
+    border: none;
+    padding: 0.75rem 1.375rem;
+    border-radius: 0.5rem;
+    font-weight: 600;
+    font-size: 0.9375rem;
+    display: inline-flex;
+    align-items: center;
+    gap: 0.625rem;
+    margin-bottom: 1.5rem;
+    cursor: pointer;
+    transition: background-color 0.2s ease;
+
+    &:hover {
+      background-color: darken(#ffffff, 5%);
+    }
+  }
+
+  .contact-title {
+    font-weight: 600;
+    font-size: 0.875rem;
+    margin-bottom: 0.625rem;
+  }
+
+  .contact-row {
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+    color: $gray-light;
+    font-size: 0.875rem;
+
+    .contact-item {
+      display: flex;
+      align-items: center;
+      gap: 0.5rem;
+    }
+
+    .divider {
+      width: 0.0625rem;
+      height: 1.125rem;
+      background: #444;
+    }
+  }
+
+  .footer-links {
+    h6 {
+      font-size: 0.9375rem;
+      font-weight: 700;
+      margin-bottom: 1.125rem;
+    }
+
+    ul {
+      list-style: none;
+      padding: 0;
+    }
+
+    li {
+      color: $gray-light;
+      font-size: 0.875rem;
+      margin-bottom: 0.75rem;
+      cursor: pointer;
+      transition: color 0.2s ease;
+
+      &:hover {
+        color: $white;
+      }
+    }
+  }
+}
+
+@media (max-width: $bp-sm) {
+  .finvesto-footer {
+    padding: 3.125rem 0 2.5rem;
+
+    .section-inner {
+      padding: 0 1.25rem;
+    }
+
+    .footer-left {
+      margin-bottom: 2.5rem;
+    }
+
+    .contact-row {
+      flex-direction: column;
+      align-items: flex-start;
+      gap: 0.75rem;
+
+      .divider {
+        display: none;
+      }
+    }
+  }
+}
